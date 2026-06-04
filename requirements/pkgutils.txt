@@ -1,4 +1,4 @@
-setuptools>=47.0.0
+setuptools>=82.0.1
 wheel>=0.29.0
 flake8==7.0.0
 tox>=4.4.8
